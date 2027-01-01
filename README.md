@@ -181,6 +181,9 @@ This is supported through `app/devices/device_adapter.py` while preserving crypt
 ---
 
 If you found this project interesting, please give it a star ⭐ Thx!!!
+<<<<<<< HEAD
 
 
 
+=======
+>>>>>>> 1935aa4 (Add vending machine IoT project)
